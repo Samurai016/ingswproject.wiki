@@ -6,7 +6,7 @@ La pagina dei comprensori visualizza i comprensori esistenti oppure un messaggio
 
 È possibile creare un nuovo comprensorio con il comando `1`.
 
-## Inserimento nuovo comprensorio
+### Inserimento nuovo comprensorio
 L'inserimento di un nuovo comprensorio prevede che venga solamente inserito il suo nome.  
 In caso si cerchi di inserire un comprensorio con un nome che già esiste, il sistema impedirà l'inserimento e lo segnalerà all'utente
 

@@ -2,9 +2,9 @@ Questo è il manuale utente dell'applicazione. Verranno spiegate in dettaglio tu
 Per quanto riguarda invece l'installazione e l'avvio, rifarsi al file [README](/Samurai016/ingswproject/blob/master/README.md)
 
 ## 📌 Indice
-1. [ℹ️ Note generali](#-note-generali)
+1. [ℹ️ Note generali](#ℹ%EF%B8%8F-note-generali)
 2. [🔐 Login](#-login)
-3. [⚙️ Home Page Configuratori](#-home-page-configuratori)
+3. [⚙️ Home Page Configuratori](#%EF%B8%8F-home-page-configuratori)
 4. [👥 Home Page Fruitori](#-home-page-fruitori)
 
 ---

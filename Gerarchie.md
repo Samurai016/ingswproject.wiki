@@ -15,7 +15,7 @@ La navigabilità interna è possibile fino al livello di una foglia, riconoscibi
 
 **Per i fruitori è possibile solo navigare le gerarchie in modalità di sola lettura.**
 
-## Creare una nuova gerarchia
+### Creare una nuova gerarchia
 L'inserimento di un nuova gerarchia prevede che vengano inseriti: `Nome`, `Descrizione` (opzionale), `Nome attributo` (opzionale).  
 In caso si cerchi di inserire una gerarchia con un nome che già esiste, il sistema impedirà l'inserimento e lo segnalerà all'utente.  
 
@@ -29,7 +29,7 @@ Successivamente il sistema chiederà di inserire i fattori di conversioni necess
 
 Alla fine dell'operazioni il sistema salverà la gerarchia creata.
 
-## Creare una nuova foglia
+### Creare una nuova foglia
 L'inserimento di un nuova foglia prevede che vengano inseriti: `Valore dell'attributo` riferito alla categoria/gerarchia padre, `Nome`, `Descrizione` (opzionale).  
 In caso si cerchi di inserire una gerarchia con un valore attributo che già esiste all'interno del dominio della categoria/gerarchia padre, il sistema impedirà l'inserimento e lo segnalerà all'utente.  
 In caso si cerchi di inserire una gerarchia con un nome che già esiste all'interno del dominio della categoria/gerarchia padre, il sistema impedirà l'inserimento e lo segnalerà all'utente.  
@@ -38,12 +38,12 @@ Successivamente il sistema chiederà di inserire i fattori di conversioni necess
 
 Alla fine dell'operazioni il sistema salverà la foglia creata.
 
-## Visualizzare i fattori di conversione
+### Visualizzare i fattori di conversione
 Quando si raggiunge, tramite la navigazione, un nodo foglia, si abiliterà l'opzione per visualizzare i fattori di conversioni relativi alla foglia selezionata.  
 Il sistema quindi calcolerà e mostrerà tutti i fattori di conversione dalla foglia selezionata a tutte le altre foglie di tutte le gerarchie esistenti.    
 Per le foglie di gerarchie diverse da quella della foglia selezionata, viene mostrato il nome della gerarchie tra parentesi tonde.  
 
-## Visualizza gli scambi
+### Visualizza gli scambi
 Quando si raggiunge, tramite la navigazione, un nodo foglia, si abiliterà l'opzione per visualizzare gli scambi relativi alla foglia selezionata.  
 Il sistema quindi mostrerà tutti gli scambi aperti/chiusi/ritirati in cui la foglia selezionata compare come oggetto della richiesta o offerta di scambio.
 

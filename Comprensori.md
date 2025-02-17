@@ -10,6 +10,5 @@ La pagina dei comprensori visualizza i comprensori esistenti oppure un messaggio
 L'inserimento di un nuovo comprensorio prevede che venga solamente inserito il suo nome.  
 In caso si cerchi di inserire un comprensorio con un nome che già esiste, il sistema impedirà l'inserimento e lo segnalerà all'utente
 
----
-#### 📝 Comandi disponibili
+## Comandi disponibili
 1. Aggiungi comprensorio

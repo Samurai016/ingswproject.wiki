@@ -48,7 +48,7 @@ Quando si raggiunge, tramite la navigazione, un nodo foglia, si abiliterà l'opz
 Il sistema quindi mostrerà tutti gli scambi aperti/chiusi/ritirati in cui la foglia selezionata compare come oggetto della richiesta o offerta di scambio.
 
 ---
-#### 📝 Comandi disponibili
+## Comandi disponibili
 a. Aggiungi gerarchia/Aggiungi foglia  
 b. Visualizza fattori di conversione (solo foglie)  
 c. Visualizza scambi (solo foglie)  

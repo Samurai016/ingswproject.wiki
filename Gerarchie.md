@@ -45,7 +45,8 @@ Per le foglie di gerarchie diverse da quella della foglia selezionata, viene mos
 
 ### Visualizza gli scambi
 Quando si raggiunge, tramite la navigazione, un nodo foglia, si abiliterà l'opzione per visualizzare gli scambi relativi alla foglia selezionata.  
-Il sistema quindi mostrerà tutti gli scambi aperti/chiusi/ritirati in cui la foglia selezionata compare come oggetto della richiesta o offerta di scambio.
+Il sistema quindi mostrerà tutti gli scambi aperti/chiusi/ritirati in cui la foglia selezionata compare come oggetto della richiesta o offerta di scambio.  
+È possibile anche navigare all'interno di un singolo scambio in modo da visualizzarne i propri dati quali: `ID`, `Oggetto richiesto`, `Oggetto offerto`, `Quantità richiesta`, `Quantità offerta`, `Stato`, `Autore`, Eventuale scambio da cui è stato chiuso, Eventuale stato della notifica, Storico dei cambiamenti di stato.  
 
 ---
 ## Comandi disponibili

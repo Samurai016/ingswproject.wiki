@@ -6,6 +6,7 @@ Per quanto riguarda invece l'installazione e l'avvio, rifarsi al file [README](/
 2. [🔐 Login](#-login)
 3. [⚙️ Home Page Configuratori](#%EF%B8%8F-home-page-configuratori)
 4. [👥 Home Page Fruitori](#-home-page-fruitori)
+5. [⚙️ Database Configuration Tool](#%EF%B8%8F-database-configuration-tool)
 
 ---
 
@@ -45,3 +46,24 @@ Per gli utenti configuratori le opzioni possibili sono:
 3. [Informazioni di sistema](/Samurai016/ingswproject/wiki/Informazioni-di-sistema)
 
 > Cliccando sulle voci è possibile navigare alla documentazione specifica
+
+## ⚙️ Database Configuration Tool
+Il **Database Configuration Tool** (o Strumento di Configurazione del Database) è un piccolo strumento di utilità integrato in questo software.
+La sua funzione è quella di mettere a disposizione dell'utente uno strumento user-friendly con cui poter creare, ripristinare o riparare la connessione al database necessaria per il corretto funzionamento dell'applicativo.  
+Lo strumento partirà in automatico all'avvio in caso il sistema non riconosca una connessione al database configurata correttamente oppure non riesca a connettersi al database. Alternativamente è possibile avviare manualmente lo strumento da riga di comando, come spiegato nella [guida all'utilizzo](https://github.com/Samurai016/ingswproject#-configurazione-della-connessione-al-database).  
+
+All'avvio dello strumento, verrà richiesta la tipologia di database da configurare. Sono attualmente supportati:
+1. MySQL
+2. SQLite
+3. Postgres
+4. Oracle
+5. SQL Server
+6. SAP Hana
+7. ClickHouse
+
+Successivamente, in base alla tipologia di database selezionato, verranno richiesti i dati necessari alla configurazione della connessione (es. hostname, credenziali, nome del database, percorso del database, ecc..).  
+Infine, il sistema verificherà la validità delle informazioni inserite.  
+In caso di errore il sistema farà ripartire la configurazione dalla richiesta della tipologia del database da configurare.  
+In caso invece le informazioni siano corrette il sistema chiederà all'utente se intende aggiornare lo schema del database al primo accesso, in caso affermativo, al successivo primo accesso, l'applicativo aggiornerà lo schema del database (eliminando tutti i dati attualmente inseriti, pertanto si consiglia di fare un backup del database prima di avviare il software). Dal secondo accesso in poi invece non verrà più aggiornato a meno che non si specifichi diversamente nel file `application.yaml`.  
+
+Se tutto procede correttamente lo strumento chiederà di riavviare il software per applicare le impostazioni appena aggiornate.
